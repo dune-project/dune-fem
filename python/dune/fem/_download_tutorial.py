@@ -91,8 +91,7 @@ def _download_tutorial(folder="fem_tutorial"):
         print(f"Downloading dune-fem tutorial version {version}.")
     else:
         ref = "tutorial/unstable"
-        print("No matching tutorial release found.")
-        print("Downloading the latest dune-fem tutorial.")
+        print("No matching tutorial release found - downloading the unstable version.")
 
     target = Path(folder)
 

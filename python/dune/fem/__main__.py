@@ -12,7 +12,7 @@ except NameError:
     _docHash = "master"
 
 parser = ArgumentParser(description='Execute DUNE-FEM commands', prog='dune.fem')
-subparsers = parser.add_subparsers(dest='command')
+subparsers = parser.add_subparsers(dest="command")
 
 # Reader
 parserConfigure = subparsers.add_parser('reader',
@@ -27,6 +27,10 @@ parserTutorial.add_argument(
     help="destination folder (default: ./fem_tutorial)",
 )
 args = parser.parse_args()
+
+if args.command is None:
+    parser.print_help()
+    parser.exit()
 
 if args.command == 'reader':
     file_path = os.path.join(os.path.abspath(os.path.dirname(__file__)), "reader")

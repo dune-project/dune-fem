@@ -12,6 +12,7 @@ add_python_targets(fem
   __main__
   _adaptation
   _spaceadaptation
+  _download_tutorial
   plotting
   view
   deprecated
